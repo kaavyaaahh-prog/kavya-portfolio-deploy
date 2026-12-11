@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kavya M — Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of Kavya M, Computer and Communication Engineering student focused on Artificial Intelligence, software development, and modern web technologies."
+    />
+    <meta
+      name="keywords"
+      content="Kavya M, Computer and Communication Engineering, Portfolio, Artificial Intelligence, Software Development, Full Stack Development, VSB Engineering College, Anna University"
+    />
+    <meta name="author" content="Kavya M" />
+    <meta name="theme-color" content="#060B17" />
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:title" content="Kavya M — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal developer portfolio of Kavya M, Computer and Communication Engineering student focused on Artificial Intelligence, software development, and modern web technologies."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kavya M — Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Building Ideas. Exploring Technology. Creating Impact. Personal developer portfolio of Kavya M."
+    />
+
+    <!-- Custom K Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Space Grotesk (Headings), Inter (Body), JetBrains Mono (Indices/Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme immediately to avoid light/dark flash -->
+    <script>
+      (function () {
+        try {
+          var valid = [
+            'midnight-blue',
+            'lavender-dream',
+            'sage-serenity',
+            'rose-gold',
+            'burgundy-luxe',
+            'ocean-breeze',
+            'minimal-monochrome',
+            'peach-blossom',
+            'emerald-elegance',
+            'sunset-glow'
+          ];
+          var darkIds = [
+            'midnight-blue',
+            'burgundy-luxe',
+            'ocean-breeze',
+            'minimal-monochrome',
+            'emerald-elegance'
+          ];
+          var saved = localStorage.getItem('kavya-portfolio-theme');
+          if (saved === 'dark') saved = 'midnight-blue';
+          if (saved === 'light') saved = 'lavender-dream';
+          var theme = valid.indexOf(saved) !== -1 ? saved : 'midnight-blue';
+          var root = document.documentElement;
+          root.classList.toggle('dark', darkIds.indexOf(theme) !== -1);
+          root.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-theme', 'midnight-blue');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
